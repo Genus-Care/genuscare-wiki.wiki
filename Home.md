@@ -1,9 +1,6 @@
 <h1 align="center">
   <br>
   <a href="https://github.com/Genus-Care"><img src="https://github.com/Genus-Care/genuscare-wiki/blob/master/images/logo_compact.png" alt="Genus Care" width="200"></a>
-  <br>
-  Genus Care
-  <br>
 </h1>
 
 <h4 align="center">The heart of care</h4>
