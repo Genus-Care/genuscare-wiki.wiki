@@ -10,7 +10,8 @@
   <a href="#phone">Phone App</a> •
   <a href="#community">Community Portal</a> •
   <a href="#ev04">SOS Button</a> •
-  <a href="#alarming">Alarm Flow</a>
+  <a href="#alarming">Alarm Flow</a> •
+  <a href="#alerts">Alerts</a>
 </p>
 
 ![screenshot](http://genus.care/wp-content/uploads/2022/03/Genus_Care_GC200D_Front-1536x779.png)
@@ -23,20 +24,84 @@ Introduction about Genus
 
 <a name="frame" />
 
-## Genus
+# Genus
 
 <a name="phone" />
 
-## Phone Apps
+# Phone Apps
 
 <a name="community" />
 
-## Community Portal
+# Community Portal
+
+## Managing users
+
+### [User overview]()
+
+### [User details]()
+
+* [Responding to alarms]()
+
+* [Responding to alerts]()
+
+* [Sensor graphs]()
+
+* [Alarm history]()
+
+* [Alert history]()
+
+* [Configuring trend analysis]()
+
+## Messages
+
+### [Creating a message]()
+
+* [Scheduling messages]()
+
+* [Repeatable messages]()
+
+* [Message alarms]()
+
+* [Examples]()
+
+### [Message history]()
 
 <a name="ev04" />
 
-## Genus SOS Button
+# Genus SOS Button
 
 <a name="alarming" />
 
-## Alarm flow
+# Alarm Flow
+
+* [Basic flow]()
+
+* [Escalations]()
+
+* [Alarm centres]()
+
+<a name="alerts" />
+
+# Alerts
+
+## Genus
+
+* [Daystart]()
+
+* [Min temperature]()
+
+* [Max temperature]()
+
+* [Air quality]()
+
+* [Low battery]()
+
+* [Shutdown]()
+
+## SOS Button
+
+* [Low battery]()
+
+* [Shutdown]()
+
+* [Fall detection]()
