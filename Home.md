@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/Genus-Care"><img src="https://storage.googleapis.com/genuscare-website-bucket/content/genus_Logo_WIDE.png?mtime=20210127160829&focal=none" alt="Genus Care" width="200"></a>
+  <a href="https://github.com/Genus-Care"><img src="https://github.com/Genus-Care/genuscare-wiki/blob/master/images/logo_compact.png" alt="Genus Care" width="200"></a>
   <br>
   Genus Care
   <br>
