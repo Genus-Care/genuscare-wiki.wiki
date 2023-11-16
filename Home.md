@@ -40,6 +40,6 @@ Introduction about Genus
 
 ## Genus SOS Button
 
-<a name="alarm" />
+<a name="alarming" />
 
 ## Alarm flow
