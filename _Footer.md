@@ -1,0 +1,1 @@
+![](https://github.com/Genus-Care/genuscare-wiki/blob/master/images/logo_horizontal.png)
